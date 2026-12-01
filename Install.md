@@ -6,11 +6,23 @@ Windows only. Takes a few minutes.
 
 1. Download `vX.Y.Z-Optiscaler-F5.zip` from the [latest release](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/releases/latest).
 2. Get NVIDIA's model file `nvngx_dlssnr.dll` (it is not in the zip):
-   - **RTX 50:** NVIDIA's original signed 310.8 file.
-   - **RTX 20 / 30 / 40:** ShortFuse's cross-generation 310.8 file, from the pinned post in the RenoDX Discord.
+   - **RTX 50:** NVIDIA's original signed **310.9.16** file.
+   - **RTX 20 / 30 / 40:** ShortFuse's cross-generation **310.9.16** file, from the
+     [pinned post in the RenoDX Discord](https://discord.com/channels/1408098019194310818/1543976771920330884).
+   - **RTX 20 / 30, optional:** this project's patched builds **V7 / V7B** and **V8 / V8B**, pinned in
+     [our Discord channel](https://discord.com/channels/1557798064339689617/1557812873445642260).
 
-   Check the file against the SHA-256 in the [setup guide](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/INSTALL-DLSSNR.md#choose-the-correct-runtime) with
-   `Get-FileHash .\nvngx_dlssnr.dll -Algorithm SHA256` in PowerShell.
+   Check the file with `Get-FileHash .\nvngx_dlssnr.dll -Algorithm SHA256` in PowerShell:
+
+   | File | SHA-256 |
+   |---|---|
+   | NVIDIA 310.9.16 (RTX 50) | `2BC19BC09A7B89DD44F73E2AC0108FCC586E2154BDD0830F242F4F040E28789F` |
+   | ShortFuse 310.9.16 (RTX 20/30/40) | `CDFA6C1EC784867182164C7836F324F087B5C9F374D0C9FE46F54999FEABF3ED` |
+   | V7 / V7B / V8 / V8B | the hash in its pinned post |
+
+   The modified files show no valid NVIDIA signature in Windows; that is expected for these exact hashes.
+   The older 310.8 files still work; their hashes are in the
+   [setup guide](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/INSTALL-DLSSNR.md#choose-the-correct-runtime).
 
 ## 2. Put them in the game
 

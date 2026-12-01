@@ -24,7 +24,8 @@
       "audience": "player",
       "sources": [
         "README.md",
-        "INSTALL-DLSSNR.md"
+        "INSTALL-DLSSNR.md",
+        "OptiScaler/dlssnr/README.md"
       ]
     },
     {
