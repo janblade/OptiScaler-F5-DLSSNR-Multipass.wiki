@@ -1,0 +1,107 @@
+{
+  "source_repo": "janblade/OptiScaler-F5-DLSSNR-Multipass",
+  "source_ref": "v0.1.40",
+  "pages": [
+    {
+      "page": "Home",
+      "audience": "player",
+      "sources": [
+        "README.md"
+      ]
+    },
+    {
+      "page": "Install",
+      "audience": "player",
+      "sources": [
+        "README.md",
+        "INSTALL-DLSSNR.md"
+      ]
+    },
+    {
+      "page": "Pick-Your-Setup",
+      "audience": "player",
+      "sources": [
+        "docs/SETUP-DX11.md",
+        "docs/SETUP-VULKAN.md",
+        "docs/SETUP-DXVK.md",
+        "docs/SETUP-RESHADE.md",
+        "TROUBLESHOOTING.md"
+      ]
+    },
+    {
+      "page": "Neural-Rendering",
+      "audience": "player",
+      "sources": [
+        "README.md",
+        "docs/NR-MENU-DETAILS.md",
+        "docs/NR-COMPATIBILITY.md",
+        "INSTALL-DLSSNR.md",
+        "OptiScaler/dlssnr/DlssNr_SuperiorScaling.h"
+      ]
+    },
+    {
+      "page": "Optical-F5Low",
+      "audience": "player",
+      "sources": [
+        "docs/SETUP-DX11.md",
+        "docs/NR-MENU-DETAILS.md",
+        "OptiScaler/native/NativeProducer.h",
+        "OptiScaler.ini"
+      ]
+    },
+    {
+      "page": "Frame-Generation",
+      "audience": "player",
+      "sources": [
+        "docs/F5LOW-FRAME-GENERATION.md",
+        "docs/DLSS-FRAME-GENERATION.md",
+        "TROUBLESHOOTING.md"
+      ]
+    },
+    {
+      "page": "Shared-LUTs-and-Weights",
+      "audience": "player",
+      "sources": [
+        "OptiScaler/dlssnr/DlssNr_Weights.h",
+        "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+        "OptiScaler/Config.cpp"
+      ]
+    },
+    {
+      "page": "Troubleshooting",
+      "audience": "player",
+      "sources": [
+        "TROUBLESHOOTING.md",
+        "INSTALL-DLSSNR.md"
+      ]
+    },
+    {
+      "page": "FAQ",
+      "audience": "player",
+      "sources": [
+        "INSTALL-DLSSNR.md",
+        "README.md",
+        "docs/F5LOW-FRAME-GENERATION.md"
+      ]
+    },
+    {
+      "page": "Contributing",
+      "audience": "contributor",
+      "sources": [
+        "main:AGENTS.md",
+        "main:CONTRIBUTING.md",
+        "main:.github/pull_request_template.md"
+      ]
+    },
+    {
+      "page": "_Sidebar",
+      "audience": "player",
+      "sources": []
+    },
+    {
+      "page": "_Footer",
+      "audience": "player",
+      "sources": []
+    }
+  ]
+}

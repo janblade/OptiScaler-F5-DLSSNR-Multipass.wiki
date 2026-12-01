@@ -1,0 +1,1 @@
+[Latest release](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/releases/latest) · [Issues](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/issues) · [Discord](https://discord.gg/xzkNNwxbZu) · [Credits](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/docs/CREDITS.md) · Written for v0.1.40
