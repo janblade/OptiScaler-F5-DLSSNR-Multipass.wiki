@@ -20,6 +20,12 @@ No. Games without an upscaler use [Optical F5Low](Optical-F5Low). Games with DLS
 **Why is it slower on my RTX 20 or 30?**
 Those cards run a much heavier path of the model. Lower the model resolution and use one pass.
 
+**Can I use Special K with OptiScaler?**
+Put `SpecialK64.dll` and an empty file named `SpecialK.dxgi` next to the game's exe and set `[Plugins] LoadSpecialK=true`.
+OptiScaler does not load Special K while one of its frame generation inputs is on (the one exception is DLSSG via
+Nvngx), because the two clash over the game's swap chain. The log then says "FG Inputs are enabled, LoadSpecialK
+disabled".
+
 **Where are my settings?**
 In `OptiScaler.ini` next to the game's exe. The menu saves over it, so edit the file only with the game closed.
 

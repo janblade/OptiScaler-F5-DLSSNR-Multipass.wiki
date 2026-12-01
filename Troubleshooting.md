@@ -28,6 +28,10 @@ In `OptiScaler.ini` set `[Log] LogToFile=true` and `LogLevel=2`, start the game,
 | F5Low is greyed out | It needs an NVIDIA GPU and `plugins\f5low.dll`; the Frame Generation page shows the reason. |
 | XeFG offers only 2x, or the frame cap is not followed | The guide's frame generation section. |
 | The game closes at start with dxvk | Both dxvk DLLs next to the exe, and OptiScaler not named `dxgi.dll`. |
+| A lot of input lag with frame generation | Framerate page, **Input** on **Auto**, not Off; Reflex on in the game; 2x on a GPU at its limit. [More](Frame-Generation). |
+| "F5Low frame generation is off" with the DLSS-G generator | NVIDIA's Streamline files are missing from `OptiScaler\streamline`: [Frame Generation](Frame-Generation). |
+| Slowdowns on an 8 GB card with Neural Rendering on | [Low video memory cards](Low-Video-Memory-Cards). |
+| "Device hung" soon after opening a menu, with Finished Picture and frame generation on | Known in v0.1.40 on 8 GB cards; a fix is in testing. Until it is released, use Neural Rendering after upscaling instead of Finished Picture, and [send logs](Sending-Logs). |
 
 ## Reporting a bug
 

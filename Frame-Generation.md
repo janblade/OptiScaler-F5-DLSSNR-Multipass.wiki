@@ -17,6 +17,12 @@ Set **FG Output** to **F5Low**, then pick its **Frame Generator**: **XeFG Tensor
 Generation page says which generator really runs, with the reason on hover. Details:
 [F5LOW-FRAME-GENERATION.md](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/docs/F5LOW-FRAME-GENERATION.md).
 
+**DLSS-G as F5Low's generator** also works on RTX 20, 30 and 40 cards: F5Low unlocks NVIDIA's DLSS-G in memory when it
+starts (nothing on disk is changed). It needs NVIDIA's Streamline files: put `sl.interposer.dll`, the other `sl.*.dll`
+files and `nvngx_dlssg.dll` into the `OptiScaler\streamline` folder (make the folder if it is not there). Without them
+F5Low cannot start and shows **"F5Low frame generation is off"**; switch the Frame Generator back to **XeFG Tensor** or
+add the files. The Frame Generation page shows what is missing.
+
 ## DLSS-G
 
 Use one owner of frame generation: the game's own (or an external unlocker), or OptiScaler's, not both. Adding NVIDIA's
@@ -27,3 +33,10 @@ files and choosing the owner: [DLSS-FRAME-GENERATION.md](https://github.com/janb
 The Framerate page sets the frame cap and low latency. Only one thing should own them: the game's Reflex, XeLL, or
 OptiScaler's limiter. If the cap is not followed, or XeFG offers only 2x, see the frame generation part of the
 [troubleshooting guide](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/TROUBLESHOOTING.md).
+
+**High input lag with frame generation?**
+1. Framerate page, **Input**: leave it on **Auto**. **Off** switches all low latency off, the game's own Reflex
+   included, and the game then queues frames ahead of the GPU. With frame generation that feels like a lot of delay.
+2. Turn NVIDIA Reflex on in the game's settings if it has it.
+3. If your GPU is already at its limit before frame generation (common on RTX 20 cards with Neural Rendering on), use
+   2x instead of 4x: generated frames cost GPU time too, and the real frames wait for them.

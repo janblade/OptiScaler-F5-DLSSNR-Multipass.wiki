@@ -65,7 +65,9 @@
       "sources": [
         "docs/F5LOW-FRAME-GENERATION.md",
         "docs/DLSS-FRAME-GENERATION.md",
-        "TROUBLESHOOTING.md"
+        "TROUBLESHOOTING.md",
+        "OptiScaler.ini",
+        "OptiScaler/framegen/f5low/F5Low.cpp"
       ]
     },
     {
@@ -82,7 +84,9 @@
       "audience": "player",
       "sources": [
         "TROUBLESHOOTING.md",
-        "INSTALL-DLSSNR.md"
+        "INSTALL-DLSSNR.md",
+        "OptiScaler.ini",
+        "docs/F5LOW-FRAME-GENERATION.md"
       ]
     },
     {
@@ -91,7 +95,9 @@
       "sources": [
         "INSTALL-DLSSNR.md",
         "README.md",
-        "docs/F5LOW-FRAME-GENERATION.md"
+        "docs/F5LOW-FRAME-GENERATION.md",
+        "OptiScaler.ini",
+        "OptiScaler/dllmain.cpp"
       ]
     },
     {
