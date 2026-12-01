@@ -8,7 +8,7 @@ XeSS**.
 | DirectX 12 with DLSS, FSR or XeSS | `dxgi.dll` | the game's upscaler | [Install](Install) |
 | DirectX 11 with DLSS | `dxgi.dll` | the game's upscaler, run as DLSS on DirectX 12 (`[Upscalers] Dx11Upscaler=dlss_12`) | [Troubleshooting guide](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/TROUBLESHOOTING.md) |
 | DirectX 11 without an upscaler | `dxgi.dll` (`winmm.dll` if another mod uses `dxgi.dll`) | [Optical F5Low](Optical-F5Low) | [SETUP-DX11.md](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/docs/SETUP-DX11.md) |
-| Vulkan game or emulator | `winmm.dll` or `version.dll` | Optical F5Low, or the game's upscaler | [SETUP-VULKAN.md](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/docs/SETUP-VULKAN.md) |
+| Vulkan game or emulator | `winmm.dll` or `version.dll` | Optical F5Low, or the game's upscaler | [SETUP-VULKAN.md](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/docs/SETUP-VULKAN.md); with DLSS: [Vulkan games with DLSS](Vulkan-Games-With-DLSS) |
 | DirectX 11 on dxvk | `winmm.dll` or `version.dll`, never `dxgi.dll` (dxvk needs it) | Optical F5Low | [SETUP-DXVK.md](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/docs/SETUP-DXVK.md) |
 | With ReShade | see the guide | | [SETUP-RESHADE.md](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/docs/SETUP-RESHADE.md) |
 

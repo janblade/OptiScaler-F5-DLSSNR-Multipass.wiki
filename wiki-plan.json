@@ -1,6 +1,16 @@
 {
   "source_repo": "janblade/OptiScaler-F5-DLSSNR-Multipass",
   "source_ref": "v0.1.40",
+  "other_ini_keys": {
+    "f5low.ini (read by f5low.dll)": [
+      "Log",
+      "Prof",
+      "Dred"
+    ],
+    "nr_port.ini (vendor-neutral port README)": [
+      "prof"
+    ]
+  },
   "pages": [
     {
       "page": "Home",
@@ -102,6 +112,42 @@
       "page": "_Footer",
       "audience": "player",
       "sources": []
+    },
+    {
+      "page": "AMD-and-Intel-GPUs",
+      "audience": "player",
+      "sources": [
+        "INSTALL-DLSSNR.md",
+        "TROUBLESHOOTING.md",
+        "OptiScaler.ini",
+        "OptiScaler/dlssnr/DlssNr_Menu.cpp"
+      ]
+    },
+    {
+      "page": "Sending-Logs",
+      "audience": "player",
+      "sources": [
+        "TROUBLESHOOTING.md",
+        "OptiScaler.ini",
+        "docs/F5LOW-FRAME-GENERATION.md"
+      ]
+    },
+    {
+      "page": "Low-Video-Memory-Cards",
+      "audience": "player",
+      "sources": [
+        "OptiScaler.ini"
+      ]
+    },
+    {
+      "page": "Vulkan-Games-With-DLSS",
+      "audience": "player",
+      "sources": [
+        "docs/SETUP-VULKAN.md",
+        "OptiScaler.ini",
+        "OptiScaler/dlssnr/DlssNr_Menu.cpp",
+        "TROUBLESHOOTING.md"
+      ]
     }
   ]
 }

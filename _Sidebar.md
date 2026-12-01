@@ -6,7 +6,15 @@
 - [Optical F5Low](Optical-F5Low)
 - [Frame Generation](Frame-Generation)
 - [Shared LUTs and weights](Shared-LUTs-and-Weights)
+
+**Your setup**
+- [AMD and Intel GPUs](AMD-and-Intel-GPUs)
+- [Vulkan games with DLSS](Vulkan-Games-With-DLSS)
+- [Low video memory cards](Low-Video-Memory-Cards)
+
+**Help**
 - [Troubleshooting](Troubleshooting)
+- [Sending logs](Sending-Logs)
 - [FAQ](FAQ)
 
 **Contributors**

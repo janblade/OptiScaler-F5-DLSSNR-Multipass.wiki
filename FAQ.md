@@ -3,8 +3,7 @@
 **Does it work on AMD or Intel cards?**
 Neural Rendering through NVIDIA's runtime needs an NVIDIA RTX card. A separate vendor-neutral build of the forwarder runs
 the same model with DirectX 12 compute instead; releases attach it as `Optional-Vendor-Neutral-DLSS5-Forwarder.zip`. It
-still needs `nvngx_dlssnr.dll`, which holds the model's weights. See "Run without an NVIDIA GPU" in the
-[setup guide](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/INSTALL-DLSSNR.md). F5Low frame generation needs an NVIDIA GPU.
+still needs `nvngx_dlssnr.dll`, which holds the model's weights. See [AMD and Intel GPUs](AMD-and-Intel-GPUs). F5Low frame generation needs an NVIDIA GPU.
 
 **My antivirus flags it.**
 OptiScaler loads by being renamed over a DLL the game imports and hooks Direct3D and Vulkan, which looks like what

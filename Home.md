@@ -17,7 +17,10 @@ work in games that have no DLSS, FSR or XeSS of their own, and **F5Low**, its ow
 | Use it in a game without DLSS | [Optical F5Low](Optical-F5Low) |
 | Add frame generation | [Frame Generation](Frame-Generation) |
 | Share LUTs and weights between games | [Shared LUTs and weights](Shared-LUTs-and-Weights) |
-| Fix a problem | [Troubleshooting](Troubleshooting) · [FAQ](FAQ) |
+| Use an AMD or Intel card | [AMD and Intel GPUs](AMD-and-Intel-GPUs) |
+| Use a Vulkan game that has DLSS | [Vulkan games with DLSS](Vulkan-Games-With-DLSS) |
+| Fix slowdowns on an 8 GB card | [Low video memory cards](Low-Video-Memory-Cards) |
+| Fix a problem | [Troubleshooting](Troubleshooting) · [Sending logs](Sending-Logs) · [FAQ](FAQ) |
 | Change the code | [Contributing](Contributing) |
 
 ## What you need
@@ -30,6 +33,14 @@ work in games that have no DLSS, FSR or XeSS of their own, and **F5Low**, its ow
 
 - Neural Rendering costs performance and can flicker or show other artefacts. Start with one pass.
 - Do not use it in anti-cheat-protected multiplayer games.
+
+## More guides in the repository
+
+- [Plugins page](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/docs/PLUGINS.md): which `.asi` plugins loaded, turning one off, the built-in multi frame generation unlock.
+- [HDR output for SDR games](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/Config.md#hdr-output-sdr-games-dx11-and-dx12): correct brightness in an HDR signal, with a live comparison.
+- [FSR 4 shader overrides for Radeon](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/docs/FSR4-OVERRIDES.md): optional installer, single-player games only.
+- [RTX 40 multi frame generation unlocker](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/docs/RTX40-MFG.md): optional.
+- [DirectX 12 loader recovery](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/docs/loader-recovery.md): when a game's load could not be handled.
 
 This wiki is written from the repository's own guides. Where a page and the repository disagree, the repository wins:
 please open an issue.

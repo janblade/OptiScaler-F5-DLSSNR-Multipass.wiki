@@ -5,6 +5,8 @@ to an AI assistant.
 
 ## Get a log first
 
+Step by step: [Sending logs](Sending-Logs).
+
 In `OptiScaler.ini` set `[Log] LogToFile=true` and `LogLevel=2`, start the game, make the problem happen, close the game.
 `OptiScaler.log` is next to the game's exe. Turn logging off again afterwards: it can cause stutter.
 
