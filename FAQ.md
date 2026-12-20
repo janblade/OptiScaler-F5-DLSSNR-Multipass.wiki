@@ -9,7 +9,7 @@ still needs `nvngx_dlssnr.dll`, which holds the model's weights. See [AMD and In
 OptiScaler loads by being renamed over a DLL the game imports and hooks Direct3D and Vulkan, which looks like what
 malware does. Check the zip's SHA-256 against the release notes and `SHA256SUMS.txt`. Cloud verdicts (ending in `!cl` or
 `!ml`) often clear by themselves. If you must play before that, exclude only that one game folder, never a drive, and
-never turn real-time protection off. Details: [setup guide](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/INSTALL-DLSSNR.md#if-antivirus-flags-the-download).
+never turn real-time protection off. Details: [setup guide](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.43/INSTALL-DLSSNR.md#if-antivirus-flags-the-download).
 
 **Can I use it online?**
 Not in anti-cheat-protected multiplayer games.
@@ -26,10 +26,14 @@ OptiScaler does not load Special K while one of its frame generation inputs is o
 Nvngx), because the two clash over the game's swap chain. The log then says "FG Inputs are enabled, LoadSpecialK
 disabled".
 
+**Can the menu be in Chinese?**
+Yes, see [Compact view, themes and language](Compact-View-and-Themes).
+
 **Where are my settings?**
 In `OptiScaler.ini` next to the game's exe. The menu saves over it, so edit the file only with the game closed.
 
 **How do I uninstall?**
+If you used the [setup program](Setup-Program), use **Remove** there. Otherwise:
 Run the uninstaller that `setup_windows.bat` created, or delete the proxy DLL, `OptiScaler.ini`, `nvngx.dll_dlssnr.dll`,
 `nvngx_dlssnr.dll` and the `OptiScaler` folder. If you use junctions, see [Shared LUTs and weights](Shared-LUTs-and-Weights)
 first.

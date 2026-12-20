@@ -1,6 +1,6 @@
 {
   "source_repo": "janblade/OptiScaler-F5-DLSSNR-Multipass",
-  "source_ref": "v0.1.40",
+  "source_ref": "v0.1.43",
   "other_ini_keys": {
     "f5low.ini (read by f5low.dll)": [
       "Log",
@@ -26,6 +26,13 @@
         "README.md",
         "INSTALL-DLSSNR.md",
         "OptiScaler/dlssnr/README.md"
+      ]
+    },
+    {
+      "page": "Setup-Program",
+      "audience": "player",
+      "sources": [
+        "installer/README.md"
       ]
     },
     {
@@ -78,6 +85,14 @@
         "OptiScaler/dlssnr/DlssNr_Weights.h",
         "OptiScaler/dlssnr/DlssNr_Menu.cpp",
         "OptiScaler/Config.cpp"
+      ]
+    },
+    {
+      "page": "Compact-View-and-Themes",
+      "audience": "player",
+      "sources": [
+        "docs/THEMES.md",
+        "OptiScaler.ini"
       ]
     },
     {

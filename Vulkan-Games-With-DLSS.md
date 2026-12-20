@@ -31,6 +31,8 @@ Then set **FG Output** and restart the game once.
 In the game's own settings: select **DLSS** (or DLAA) and turn the game's own frame generation and Reflex off, so
 OptiScaler is the one owner.
 
+**Finished Picture** works with the game's own DLSS (not with FSR or XeSS), on both routes.
+
 ## Frame cap
 
 `FramerateLimit` (Framerate page) caps the frames you **see**. With 4x frame generation the game itself runs at a quarter

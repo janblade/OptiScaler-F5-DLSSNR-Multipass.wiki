@@ -55,4 +55,4 @@ Keep the shipped `nr_port.ini`: its settings are the tested fast ones. For a spe
 minute and send `nr_port.log`.
 
 Use a DirectX 12 game for Neural Rendering on these cards. Details: "Run without an NVIDIA GPU" in the
-[setup guide](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/INSTALL-DLSSNR.md) and the README in the optional zip.
+[setup guide](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.43/INSTALL-DLSSNR.md) and the README in the optional zip.

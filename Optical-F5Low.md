@@ -21,6 +21,12 @@ Open the **Optical F5Low** page in the menu and pick a mode (**NR + frame genera
 - **Scene cuts start fresh.** On a hard cut (a camera cut, a loading screen) the motion and Neural Rendering reset.
   That is correct, but in dialogue with many camera cuts it can show as a short change at each cut.
 
+## Cleaner screen borders
+
+**Fill motion that cannot be matched** (on by default) gives cleaner screen borders and edges in generated frames, most
+visible when the camera turns fast at a low frame rate. It costs about 0.2 ms at 1440p in games where no depth is found,
+almost nothing elsewhere.
+
 ## Motion profile
 
 The page offers motion profiles for kinds of games. Profiles that have not beaten Default in the tests are not offered.
@@ -29,4 +35,4 @@ Default is the right start.
 ## Costs
 
 The motion estimate runs every frame, about a millisecond of GPU time. If it costs frames even with Neural Rendering and
-frame generation unused, see that entry in the [troubleshooting guide](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.40/TROUBLESHOOTING.md).
+frame generation unused, see that entry in the [troubleshooting guide](https://github.com/janblade/OptiScaler-F5-DLSSNR-Multipass/blob/v0.1.43/TROUBLESHOOTING.md).
